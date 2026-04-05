@@ -3,8 +3,8 @@ const axios = require("axios");
 const app = express();
 app.use(express.json());
 // ===== إعداداتك =====
-const PAGE_ACCESS_TOKEN = "EAAN7HzPdiMsBRI1C173Y17YbfdIpZCvFzcCFhJ5qhEfQ4GLB8RqHbDX2lZCAVz0bhG89diwMyiSGjl0mY9qsgiuwNX0zOK0FJyDreo8Lhy2zTbbmLs7ZCvS36b61Y8myulQZAn8RXdi0foOZAfGW5dHB8wQNXvSxjcrQUy9jyYBLXX1HP3zx7ZA6RM4HqrbWPzkEfHrpaKpMAfl0YxUmEPNMSJzmWkYMQfzOi117NqcwtHfjRM5CBX";
-const VERIFY_TOKEN = "59ce298b6325db48f4506fdab0874e44";
+const PAGE_ACCESS_TOKEN = process.env.PAGE_ACCESS_TOKEN;
+const VERIFY_TOKEN = process.env.VERIFY_TOKEN;
 
 // ===== ذاكرة البوت =====
 const sessions = {};
